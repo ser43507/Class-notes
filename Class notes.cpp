@@ -2,19 +2,81 @@
 //
 
 #include <iostream>
+#include <string>
+using namespace std; 
 
 int main()
 {
-    std::cout << "Hello World!\n";
+    int score1 = 100;
+    int score2 = 200; 
+    int score3 = 300; 
+    cout << "Enter 3 numbers with a space between them. " << endl; 
+    cin >> score1, score2, score3; 
+    if (score1 > score2)
+
+        // no need for ; after if statement 
+    {
+        cout << "score 1 is more than score 2" << endl;
+        cout << "score1 was " << score1;
+        cout << "score2 was " << score2;
+        cout << "We are done";
+    }
+
+        else if (score1 > score3)
+        {
+            cout << "score 1 is more than score 3" << endl; ;
+            cout << "score1 was " << score1;
+            cout << "score3 was " << score3;
+            cout << "We are done";
+        }
+    
+     else
+    {
+        cout << "score 2 is more than score 1" << endl; ;
+        cout << "score1 was " << score1;
+        cout << "score2 was " << score2;
+        cout << "We are done";
+    }
+
+ 
+
 }
 
-// Run program: Ctrl + F5 or Debug > Start Without Debugging menu
-// Debug program: F5 or Debug > Start Debugging menu
+int main()
+{
+    string string1 = "ABC "; 
+    string string2 = "AAA"; 
+    if (string1 > string2)
+        cout << "String1 is larger";
+    else 
+        cout << "String2 is larger"; 
+    cout << endl; 
+}
 
-// Tips for Getting Started: 
-//   1. Use the Solution Explorer window to add/manage files
-//   2. Use the Team Explorer window to connect to source control
-//   3. Use the Output window to see build output and other messages
-//   4. Use the Error List window to view errors
-//   5. Go to Project > Add New Item to create new code files, or Project > Add Existing Item to add existing code files to the project
-//   6. In the future, to open this project again, go to File > Open > Project and select the .sln file
+int main()
+{
+    string string1 = "ABC ";
+    string string2 = "AAA";
+    string2 > string1 ? << cout << "String1 is larger" : "String2 is larger";
+
+}
+
+
+int main()
+{
+    char Grade = 'C'; 
+    switch (Grade)
+    {
+    case 'A': cout << "Great job" << endl; 
+        break;
+    case 'B': cout << "Good job" << endl;
+        break;
+    case 'C': cout << "OK job" << endl; 
+        break;
+    case 'D': cout << "Not great" << endl;
+        break;
+    default: cout << "Sorry - try again" << endl; 
+
+    }
+
+}
